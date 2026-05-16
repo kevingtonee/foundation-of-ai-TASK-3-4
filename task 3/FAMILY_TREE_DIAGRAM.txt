@@ -1,0 +1,92 @@
+CUSTOM FAMILY TREE STRUCTURE
+============================
+
+GENERATION 1 (Grandparents)
+----------------------------
+    James ♂ ═══ Margaret ♀          Robert ♂ ═══ Elizabeth ♀
+         |                                  |
+         +----------------------------------+
+         |                                  |
+    ┌────┴────┐                     ┌───────┼────────┬────────┐
+    |         |                     |       |        |        |
+
+
+GENERATION 2 (Parents, Aunts & Uncles)
+---------------------------------------
+William ♂  David ♂ ═══ Patricia ♀   Susan ♀  Jennifer ♀  Michael ♂
+    |         |                        |         |           |
+    ╞═════════╡                        |         |           |
+    |                                  |         |           |
+    └──────────────────────────────────┘         |           |
+                    |                            |           |
+         ┌──────────┼──────────┐          ┌──────┴─────┐     |
+         |          |          |          |      |     |     |
+         ↓          ↓          ↓          ↓      ↓     ↓     ↓
+
+
+GENERATION 3 (Children & Cousins)
+----------------------------------
+    Daniel ♂   Emily ♀   Christopher ♂   Matthew ♂   Jessica ♀   Sarah ♀   Amanda ♀   Andrew ♂
+       |          |
+       |          |
+    ┌──┴──┐    ┌──┴──┐
+    |     |    |     |
+    ↓     ↓    ↓     ↓
+
+
+GENERATION 4 (Grandchildren)
+-----------------------------
+Joshua ♂  Olivia ♀  Benjamin ♂  Sophia ♀
+
+
+RELATIONSHIP KEY
+================
+═══  Marriage/Partnership
+ |   Parent-Child relationship
+ ♂   Male
+ ♀   Female
+
+
+RELATIONSHIPS DEMONSTRATED
+==========================
+
+1. GRANDPARENTS:
+   - James and Margaret are grandparents to Daniel, Emily, Christopher, Matthew, and Jessica
+   - Robert and Elizabeth are grandparents to Daniel, Emily, Christopher, Sarah, Amanda, and Andrew
+
+2. PARENTS:
+   - William and Susan are parents of Daniel, Emily, and Christopher
+
+3. CHILDREN:
+   - Daniel, Emily, and Christopher are children of William and Susan
+
+4. GRANDCHILDREN:
+   - Joshua and Olivia are grandchildren of William and Susan (through Daniel)
+   - Benjamin and Sophia are grandchildren of William and Susan (through Emily)
+   - Joshua, Olivia, Benjamin, and Sophia are great-grandchildren of James, Margaret, Robert, and Elizabeth
+
+5. COUSINS:
+   - Daniel, Emily, and Christopher are cousins to Matthew and Jessica
+   - Daniel, Emily, and Christopher are cousins to Sarah and Amanda
+   - Daniel, Emily, and Christopher are cousins to Andrew
+   - Matthew and Jessica are cousins to Sarah, Amanda, and Andrew
+
+6. UNCLES:
+   - David is uncle to Daniel, Emily, and Christopher
+   - Michael is uncle to Daniel, Emily, and Christopher
+   - William is uncle to Matthew, Jessica, Sarah, Amanda, and Andrew
+
+7. AUNTS:
+   - Patricia is aunt to Daniel, Emily, and Christopher (married to David)
+   - Jennifer is aunt to Daniel, Emily, and Christopher
+   - Susan is aunt to Matthew, Jessica, Sarah, Amanda, and Andrew
+
+
+TOTAL FAMILY MEMBERS
+====================
+Generation 1: 4 people (2 males, 2 females)
+Generation 2: 6 people (3 males, 3 females)
+Generation 3: 8 people (5 males, 3 females)
+Generation 4: 4 people (2 males, 2 females)
+
+TOTAL: 22 family members
